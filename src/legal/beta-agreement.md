@@ -136,7 +136,7 @@ Read it before signing. It is written to be understood, not to hide anything. If
 
 **Sermount** (Victoreels Media, LLC)
 Name: Forrensy Nanlohy  Title: Managing Member
-Email: sermountapp@gmail.com  Address: 226 Lingefelt Lane, Canton, GA 30115
+Email: sermountapp@gmail.com  Address: Canton, Georgia, USA (full postal address on request, and on the signed copy)
 Signature: ________________________  Date: ____________
 
 **Church**
