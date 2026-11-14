@@ -23,7 +23,6 @@ A few things are worth saying plainly before the detail:
 | Account information | Name, email, church name, login details | To run your account and contact you |
 | Sermon content | Audio files, subtitle files, YouTube links, transcripts, generated text, rendered clips, speaker profiles | To provide the service |
 | Technical information | IP address, browser, pages visited, error reports | To keep the service working and secure |
-| YouTube connection | Access tokens, channel identity | Only if you connect your channel |
 
 ## Three kinds of people
 
@@ -31,7 +30,7 @@ Sermount touches three groups, and only the first one ever creates an account.
 
 **Church administrators and team members.** You sign up, upload sermons, and use the output. We collect your account information and how you use Sermount.
 
-**Speakers.** Pastors and guest preachers whose sermons are processed. Sermount builds an internal profile of each speaker's preaching style. The section "Speaker profiles" below explains exactly what that is. Speakers do not need an account, and your church confirms their agreement before processing their sermons.
+**Speakers.** Pastors and guest preachers whose sermons are processed. Sermount builds an internal profile of each speaker's preaching style. The section "Speaker profiles" below explains exactly what that is. Speakers do not need an account. Your church is responsible for having the authority to process its speakers' sermons and for telling them what this section says; a speaker with a question or request goes to the church first.
 
 **People mentioned in sermons.** Congregants, families, and others named in prayer requests, stories, and announcements. Sermount does not collect anything about them directly, but their names and situations can appear in transcripts and generated text. The church controls that content and can edit or delete it. If you are one of these people and want something removed, contact the church first. It can act immediately. You can also contact us and we will work with the church.
 
@@ -42,8 +41,6 @@ Sermount touches three groups, and only the first one ever creates an account.
 **Content we generate for you.** Transcripts, word-level timing data, summaries, quotes, scripture references, discussion material, social post text, search indexes, speaker profiles, and the short video or audio clips you choose to render, all derived from your sermons.
 
 **Information collected automatically.** IP address, browser type, the pages you visit within Sermount, timestamps, and error reports when something breaks. Sermount uses only the cookies needed to keep you logged in and keep the app secure. There are no advertising cookies, no analytics trackers, and no tracking pixels.
-
-**If you connect a YouTube channel.** See the Google section below.
 
 ## How we use it
 
@@ -79,7 +76,6 @@ We use a small number of service providers. Each processes data only on our inst
 | Resend | Sends service emails | Your email address and message content |
 | Sentry | Collects error reports when something breaks | Technical details of the error. Personal data is switched off at the source, URLs are scrubbed of tokens, and request bodies are not sent |
 | Static ISP proxy provider | Retrieves audio, and the clip ranges you select, from YouTube links on your behalf | The YouTube URL only |
-| Google (YouTube) | Channel connection, if you choose to connect one | See the Google section |
 | RunPod | Two jobs on a rented GPU server. (1) Word-level timing alignment, run after your sermon's content is finished: the worker downloads the audio, aligns the words, returns the timings, and deletes its copy. (2) Clip rendering, only when you click Generate: the worker fetches just the range you selected (from your YouTube link, or your uploaded audio), adds captions if you asked for them, uploads the finished file to our storage, and deletes its copy. Neither worker keeps files or logs words. RunPod's platform keeps the job result for about 30 minutes after completion, and deletes the job itself, including its request, within 24 hours | Alignment: sermon audio by a short-lived link (expires within two hours) and the word list. Clip rendering: the YouTube link or a short-lived audio link, the selected time range, the caption words for that range, and a short-lived upload link, for the duration of the job |
 | Web3Forms | Receives the beta-interest and contact forms submitted on sermount.com and emails them to us | The name, email, church name and message you type into those forms. Nothing from inside the app. Web3Forms keeps a copy of submissions for up to three years under its own terms |
 | Stripe | Payment processing, **not active during the free beta** | Billing details, when paid plans begin |
@@ -87,14 +83,6 @@ We use a small number of service providers. Each processes data only on our inst
 Both Anthropic and OpenAI state in their API terms that customer data sent through the API is not used to train their models. We rely on those terms and hold them to it. We last checked both vendors' published terms on November 13, 2026.
 
 We will update this table before adding a provider that handles your content.
-
-## If you connect a YouTube channel
-
-Connecting is optional. If you do, we ask Google for permission to view your channel and its videos. Today Sermount uses this connection only to confirm which channel is connected and show it on your settings page. Sermount does not post to, edit, or delete anything on your channel. If we add features that use the connection (for example, importing sermons straight from your channel), we will update this notice first.
-
-We store the access and refresh tokens Google gives us so that you do not have to reconnect every time. You can disconnect at any time from Sermount's settings page or from your Google account permissions, and we delete the tokens when you do.
-
-Sermount's use of information received from Google APIs follows the Google API Services User Data Policy, including its Limited Use requirements. We do not use Google user data for advertising, do not sell it, and do not let humans read it except with your permission, for security, or as required by law.
 
 ## Scripture
 
@@ -111,7 +99,6 @@ Sermount does not look up or insert Bible text from any Bible publisher. Scriptu
 | After your account closes | 30 days for you to export, then deleted |
 | Account information | While your account is active, then deleted with the content |
 | Technical logs and error reports | Up to 90 days |
-| YouTube tokens | Until you disconnect, or your account closes |
 | Database backups | Rolling 7 days, held by our database provider |
 
 Deletion is reviewed and approved by a person before it runs, so it can take a few days beyond the dates above. Backup copies expire within seven days of deletion.

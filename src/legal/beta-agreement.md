@@ -32,7 +32,7 @@ Read it before signing. It is written to be understood, not to hide anything. If
 
 ## 3. What you give us
 
-3.1 **Sermon content.** You will upload sermon recordings, upload subtitle files, or give us links to sermon videos on YouTube. You confirm that your Church owns these recordings or has the right to have them processed, and that every person who preaches in them has agreed to participate as described in Section 6.
+3.1 **Sermon content.** You will upload sermon recordings, upload subtitle files, or give us links to sermon videos on YouTube. You confirm that your Church owns these recordings or has the right to have them processed, and that you have the authority described in Section 6.4 for every person who preaches in them.
 
 3.2 **YouTube links.** When you give us a YouTube link, you confirm the video is your Church's own recording, posted on a channel your Church controls, and you authorize Sermount to retrieve the audio, and the portions of video you select for clips, on your behalf for processing. Sermount is not responsible for the terms of service between your Church and YouTube.
 
@@ -70,11 +70,13 @@ Read it before signing. It is written to be understood, not to hide anything. If
 
 6.3 **Guest speakers are profiled too.** Any speaker whose sermon you process under your Church's account gets a profile owned by your Church's account. If that speaker later preaches at another Sermount church, that church builds its own separate profile from its own recordings. Profiles never move between churches.
 
-6.4 **Consent.** Before you process a speaker's sermon, that speaker must have agreed. We provide a one-page Speaker Acknowledgment for this. You keep the signed copies. You confirm to us that every profiled speaker has agreed.
+6.4 **Your speakers.** Every speaker whose sermon you process under your Church's account, whether staff or guest, is covered by this agreement through your Church. You confirm that your Church has the authority to have each of those speakers' sermons processed and profiled as this Section describes, and that you have told each of them, in substance, what this Section says. We provide an optional one-page Speaker Acknowledgment you can use for that; whether you use it is up to you.
 
 6.5 **Control.** Your Church's administrator can archive a speaker, which suspends the profile and frees a slot, or delete a speaker, which removes the profile. A speaker who wants either done asks your Church. If a speaker contacts us directly, we will confirm with your Church before acting.
 
 6.6 Voice-matched output is produced for active speaker profiles. If a sermon's speaker has been archived, regenerating that sermon's content will produce useful but less speaker-specific text, and Sermount says so on screen.
+
+6.7 **Speaker complaints.** Your Church, not Sermount, handles any complaint, question, or request from a speaker about the processing or profiling of that speaker's sermons. If a speaker brings a claim against Sermount that arises from your Church not having the authority described in 6.4, your Church will cover Sermount's reasonable costs of dealing with that claim, including legal fees.
 
 ## 7. Using the output
 
@@ -108,7 +110,7 @@ Read it before signing. It is written to be understood, not to hide anything. If
 
 11.1 Sermount is provided **as is** during the beta, with no warranty of any kind, express or implied. We do not promise that it will be available, accurate, secure, or free of errors, or that data will not be lost.
 
-11.2 To the fullest extent the law allows, Sermount's total liability to your Church for anything arising out of the beta is limited to **one hundred dollars ($100)** or the amount you paid us, whichever is greater. We are not liable for indirect, consequential, or special damages, including lost data or lost opportunities.
+11.2 To the fullest extent the law allows, Sermount's total liability to your Church for anything arising out of the beta is limited to the greater of **one hundred dollars ($100)** or the fees your Church paid us for the one month before the event that gave rise to the claim. We are not liable for indirect, consequential, or special damages, including lost data or lost opportunities.
 
 11.3 Nothing in this section limits liability that cannot be limited by law.
 
@@ -116,13 +118,13 @@ Read it before signing. It is written to be understood, not to hide anything. If
 
 12.1 Either of us may end this agreement at any time by written notice, including email. Section 8 governs what happens to your data.
 
-12.2 Sections 4, 5, 6.2, 8, 9, 11, and 13 survive the end of this agreement.
+12.2 Sections 4, 5, 6.2, 6.7, 8, 9, 11, and 13 survive the end of this agreement.
 
 ## 13. General
 
 13.1 This agreement is governed by the laws of the State of Georgia. Any dispute will be heard in the state or federal courts serving the county where Sermount's principal office is located.
 
-13.2 This agreement, together with the Privacy Notice and the Speaker Acknowledgment, is the entire agreement between us for the beta. Changes must be in writing and agreed by both of us.
+13.2 This agreement, together with the Privacy Notice, is the entire agreement between us for the beta. Changes must be in writing and agreed by both of us.
 
 13.3 If any part of this agreement is found unenforceable, the rest remains in effect.
 
