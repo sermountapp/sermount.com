@@ -53,7 +53,7 @@ We do not use your content for advertising, for training AI models, or for build
 
 ## Speaker profiles
 
-To make output sound like the preacher, Sermount builds an internal profile of each speaker from that speaker's own sermons at your church. It is a written description of preaching style: characteristic phrases, recurring themes, tone, sentence patterns, and how the speaker tends to open, teach, and close. It updates automatically each time a new sermon by that speaker is processed, and grows more accurate over time.
+To make output sound like the preacher, Sermount keeps an internal profile of each speaker, built only from that speaker's own sermons at your church. It is a written description of preaching style, such as recurring themes and characteristic phrases. It updates each time a new sermon by that speaker is processed.
 
 What it is not: a voice clone, an audio fingerprint, a recording, or a judgment about the speaker's doctrine or ability.
 

@@ -64,7 +64,7 @@ Read it before signing. It is written to be understood, not to hide anything. If
 
 ## 6. Speaker profiles
 
-6.1 To make output sound like your preacher rather than like a machine, Sermount builds an internal profile of each speaker from that speaker's own sermons at your Church. The profile is a written description of preaching style: characteristic phrases, recurring themes, tone, sentence patterns, and how the speaker tends to open, teach, and close. It updates automatically each time a new sermon by that speaker is processed.
+6.1 To make output sound like your preacher rather than like a machine, Sermount keeps an internal profile of each speaker, built only from that speaker's own sermons at your Church. The profile is a written description of preaching style, such as recurring themes and characteristic phrases. It updates each time a new sermon by that speaker is processed.
 
 6.2 The profile is **not** a voice clone, an audio fingerprint, or a recording. It contains no judgment about the speaker's doctrine or ability. It is never shown publicly. It is never shown to your Church's users either. It is Sermount's confidential working data, used only to shape output for your Church.
 
