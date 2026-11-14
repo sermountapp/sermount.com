@@ -1,4 +1,5 @@
 ---
 import Legal from '../layouts/Legal.astro';
+import { compiledContent, getHeadings } from '../legal/beta-agreement.md';
 ---
-<Legal title="Terms of Service" description="Sermount's Terms of Service. Placeholder until the final text is published." sections={4} />
+<Legal title="Beta Program Agreement" description="The agreement a church signs to join the Sermount beta." headings={getHeadings()} html={await compiledContent()} />
